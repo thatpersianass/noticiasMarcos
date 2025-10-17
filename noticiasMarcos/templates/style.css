@@ -1,0 +1,163 @@
+/*
+Theme Name: noticiasMarcos
+Theme URI: http://example.com
+Author: Tu Nombre
+Author URI: http://example.com
+Description: Tema minimal para mostrar noticias - ejercicio.
+Version: 1.0
+License: GNU General Public License v2 or later
+Text Domain: noticias-tema
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #3a1b5e;
+    /* morado oscuro */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #f3e8ff;
+    /* morado muy suave */
+}
+
+/* Header */
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: #6a1b9a;
+    /* morado intenso */
+    color: #f3e8ff;
+    /* morado muy claro */
+}
+
+.site-branding {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.site-branding img {
+    height: 48px;
+    width: auto;
+}
+
+/* Nav */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 16px;
+}
+
+.main-nav a {
+    color: #e1bee7;
+    /* morado claro */
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #d500f9;
+    /* morado vibrante */
+    text-decoration: underline;
+    text-shadow: 0 0 5px #d500f9;
+}
+
+/* Main content */
+.site-main {
+    flex: 1;
+    padding: 24px;
+    background: #f8f0ff;
+    /* morado muy suave de fondo */
+}
+
+/* Post list */
+.post {
+    background: #e1bee7;
+    /* morado pastel */
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 6px;
+    text-align: left;
+    border: 1px solid #9c27b0;
+    /* borde morado más oscuro */
+}
+
+.post h2 {
+    margin-bottom: 8px;
+    font-size: 1.25rem;
+    color: #6a1b9a;
+    /* morado intenso */
+}
+
+/* Footer */
+.site-footer {
+    background: #6a1b9a;
+    /* morado intenso */
+    color: #f3e8ff;
+    /* morado muy claro */
+    padding: 20px;
+}
+
+.footer-menus {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.footer-menu {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-menu li a {
+    color: #e1bee7;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.footer-menu li a:hover {
+    color: #d500f9;
+    text-decoration: underline;
+    text-shadow: 0 0 5px #d500f9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-nav ul {
+        flex-direction: column;
+        gap: 8px;
+        align-items: center;
+    }
+
+    .site-header {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+
+    .footer-menus {
+        flex-direction: column;
+        align-items: center;
+    }
+}
